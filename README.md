@@ -82,3 +82,20 @@ cinematic_movie_studio/
    npm run build
    npm run preview
    ```
+
+---
+
+## Limitations
+
+- **Browser Codec Support:** Direct video export (`videoExporter.js`) relies on browser `MediaRecorder` API codecs (WebM/VP8/VP9), which vary slightly across browsers.
+- **Client-Side Rendering:** High-resolution multi-minute exports are bounded by client CPU/GPU canvas frame rate.
+
+## Development Roadmap
+
+- [x] 7-scene widescreen sequencer, Ken Burns camera motions, Web Audio procedural soundscape, and canvas video exporter.
+- [ ] Add custom storyboard JSON import/export and scene duration timeline scrubbing presets.
+
+## License
+
+Licensed under the [MIT License](./LICENSE).
+
